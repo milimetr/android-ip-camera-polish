@@ -1,16 +1,13 @@
-## What's Changed
-**Features**
-- Scheduled streaming windows by time and day #299
-- Low-light live exposure for dark scenes #316
-- Permanent wake lock with battery optimization warning #314 #317
-- Optionally set an OpenTunnel tunnel name #306 #312
-- Record video without audio #298
+## Android IP Camera 0.26.0  Polska wersja jzykowa
 
-**Fixes**
-- Burn OSD into snapshot images #308
-- Ignore query parameters on stream routes #310
-- Deadline-based MJPEG FPS cap #313
-- Log wake-lock release state #318
+Polskie tumaczenie aplikacji **Android IP Camera**.
 
-**Build & CI**
+**Oryginalny autor:** DigitallyRefined  
+**Oryginalny projekt:** https://github.com/DigitallyRefined/android-ip-camera
+
+Aplikacja bazuje na oryginalnym projekcie udostpnianym na licencji MIT. Zachowano oryginalne autorstwo i licencj, a dodatkowo przygotowano polsk wersj jzykow.
+
+### Co nowego?
+- Dodano jzyk polski.
+- Przetumaczono interfejs aplikacji.
 ...

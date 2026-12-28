@@ -1,1 +1,1 @@
-Android IP Camera
+android-ip-camera-polish
